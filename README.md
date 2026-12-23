@@ -3,7 +3,7 @@
 ![IWAN](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,50:1E3A8A,100:2563EB\&height=250\&section=header\&text=TRIWANTO\&fontSize=72\&fontColor=F1F5F9\&fontAlignY=36\&animation=fadeIn\&desc=Data%20Scientist%20%7C%20Data%20Analyst%20%7C%20AI%2FML%20Engineer\&descSize=18\&descAlignY=58)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/tri-wanto-1b6b81270/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)](https://iwannnwnwebsite.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)](https://iwaannnportfolio.vercel.app/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)](https://www.instagram.com/_iwantri13/)
 
 </div>
